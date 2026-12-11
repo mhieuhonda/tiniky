@@ -1,0 +1,17 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-be11ec429448b8d53705f16ee06aa60131d2d861812a060ca24303644b62e37a */
+/* JADX INFO: loaded from: classes.dex */
+public final class ua {
+    public int a;
+    public int b;
+    public int c;
+    public boolean d;
+    public boolean e;
+    public int f;
+    public d9 g;
+    public int h;
+    public int i;
+    public boolean j;
+    public boolean k;
+}

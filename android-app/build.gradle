@@ -1,0 +1,7 @@
+// Root build file — Tiniky recovery build
+// LƯU Ý: file này được TÁI DỰNG từ artifact APK (không phải file gốc,
+// file build gốc đã mất cùng máy chủ CI). Xem RECOVERY_REPORT.md ở gốc repo.
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+    id 'org.jetbrains.kotlin.android' version '2.0.21' apply false
+}

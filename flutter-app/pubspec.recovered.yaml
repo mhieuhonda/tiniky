@@ -1,0 +1,87 @@
+# ===========================================================================
+# pubspec.yaml TÁI DỰNG cho phần Flutter của Tiniky (package: social_app)
+#
+# - Danh sách plugin ANDROID lấy từ GeneratedPluginRegistrant (20 plugin).
+# - Danh sách package DART lấy từ chuỗi trong libapp.so + NOTICES.Z
+#   (256 package phát hiện — xem analysis/notices_packages.txt).
+# - KHÔNG thể biết version chính xác từng dependency (không có pubspec.lock
+#   trong APK) — hãy chạy `flutter pub upgrade` để lấy bản mới tương thích.
+# - File này chưa dùng build được ngay: cần viết lại lib/ (xem DART_SOURCE_MAP.md).
+# ===========================================================================
+name: social_app
+description: Tiniky — social network (recovered source tree)
+publish_to: "none"
+version: 1.2.80+12082
+
+environment:
+  # Dart 3.13.5 (snapshot hash 0451907c2eaa8467e848c0067bfe8ed4, arm64,
+  # compressed-pointers) — dùng bản Flutter release tương ứng
+  sdk: ">=3.13.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ---- Xác thực & backend (Supabase) ----
+  supabase_flutter: ^2.0.0        # bọc gotrue + postgrest + realtime_client + storage_client
+
+  # ---- Plugins có trong GeneratedPluginRegistrant ----
+  app_links: ^6.0.0               # deep link (scheme: tiniky://)
+  audio_session: ^0.2.0
+  connectivity_plus: ^6.0.0
+  flutter_image_compress: ^2.3.0
+  flutter_webrtc: ^0.12.0         # libjingle_peerconnection_so.so, gọi điện video
+  geolocator: ^13.0.0
+  google_sign_in: ^6.2.0
+  image_picker: ^1.1.0
+  in_app_purchase: ^3.2.0
+  jni: ^0.14.0                    # libdartjni.so
+  just_audio: ^0.9.0
+  package_info_plus: ^8.0.0
+  share_plus: ^10.0.0
+  shared_preferences: ^2.3.0
+  sqflite: ^2.4.0
+  url_launcher: ^6.3.0
+  video_compress: ^3.1.0
+  video_player: ^2.9.0
+
+  # ---- Phát hiện mạnh trong bytecode/NOTICES ----
+  flutter_animate: ^4.5.0
+  flutter_cache_manager: ^3.4.0
+  rxdart: ^0.28.0
+  http: ^1.2.0
+  intl: ^0.19.0
+  uuid: ^4.5.0
+  crypto: ^3.0.0
+  archive: ^3.6.0
+  path: ^1.9.0
+  web_socket_channel: ^3.0.0
+  image: ^4.3.0                    # package:image — 149 tham chiếu trong snapshot
+
+  # ---- Fonts (từ FontManifest.json) ----
+  cupertino_icons: ^1.0.0
+  fluentui_system_icons: ^1.1.0
+
+  # ---- Nền tảng (một số plugin cần flutter_plugin_android_lifecycle) ----
+  flutter_plugin_android_lifecycle: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: TinikyGold
+      fonts:
+        - asset: assets/fonts/PinyonScript-Regular.ttf
+    - family: TinikySignature
+      fonts:
+        - asset: assets/fonts/MrsSaintDelafield-Regular.ttf
+    - family: TinikyCaps
+      fonts:
+        - asset: assets/fonts/Cinzel.ttf
+
+  # Toàn bộ assets gốc nằm ở ../android-app/app/src/main/assets/flutter_assets/
+  # (icons, illustrations, l10n/*.json 22 ngôn ngữ, shaders, sounds...)
+  assets:
+    - assets/

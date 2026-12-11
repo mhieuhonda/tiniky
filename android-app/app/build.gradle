@@ -1,0 +1,110 @@
+// ===========================================================================
+// Tiniky (com.tiniky.social) — module app TÁI DỰNG từ APK phát hành v1.2.80
+// (versionCode 12082, minSdk 29, targetSdk 36)
+//
+// CẢNH BÁO QUAN TRỌNG (đọc RECOVERY_REPORT.md ở gốc repo):
+// - File Gradle gốc đã mất vĩnh viễn; dependencies dưới đây được suy ra từ
+//   META-INF/*.version + AndroidManifest của APK, nên CHỈ GẦN ĐÚNG.
+// - Route build chuẩn 100% là `apktool b decompiled/apktool-base` (xem README).
+// - Module này là khung Android thuần để tiếp tục phát triển lớp native
+//   (gọi điện, bubble chat, FCM); logic Flutter nằm trong libapp.so.
+// ===========================================================================
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.tiniky.social'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.tiniky.social'
+        minSdk 29
+        targetSdk 36
+        versionCode 12082
+        versionName '1.2.80'
+        // APK gốc chỉ ship arm64-v8a
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    // R8 đã bật trong bản phát hành (class bị đổi tên a.smali, a0.smali...)
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                          'proguard-rules.pro'
+        }
+    }
+
+    // Thư mục chứa mã Java DECOMPILED (jadx) — chỉ để THAM KHẢO,
+    // KHÔNG biên dịch (tham chiếu tới class bị R8 đổi tên defpackage.*)
+    sourceSets {
+        main {
+            java.srcDirs = ['src/main/java']
+            // reference-java cố tình không đưa vào srcDirs
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging false   // extractNativeLibs=false trong manifest gốc
+        }
+    }
+}
+
+dependencies {
+    // ---- Flutter embedding (Dart 3.13.5, snapshot hash 0451907c2eaa8467e848c0067bfe8ed4).
+    // Hãy khớp version với bản Flutter release chứa Dart 3.13.5.
+    // implementation 'io.flutter:flutter_embedding:<flutter-release-version>'
+
+    // ---- Suy ra từ META-INF/*.version trong base APK ----
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.activity:activity-ktx:1.9.3'
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.fragment:fragment-ktx:1.8.5'
+    implementation 'androidx.biometric:biometric:1.1.0'
+    implementation 'androidx.browser:browser:1.8.0'
+    implementation 'androidx.credentials:credentials:1.3.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.3.0'
+    implementation 'androidx.datastore:datastore-preferences:1.1.1'
+    implementation 'androidx.emoji2:emoji2:1.5.0'
+    implementation 'androidx.exifinterface:exifinterface:1.3.7'
+    implementation 'androidx.heifwriter:heifwriter:1.0.0'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-process:2.8.7'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
+    implementation 'androidx.media:media:1.7.0'
+    implementation 'androidx.media3:media3-common:1.5.1'
+    implementation 'androidx.preference:preference:1.2.1'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.savedstate:savedstate:1.2.1'
+    implementation 'androidx.window:window:1.3.0'
+    implementation 'androidx.profileinstaller:profileinstaller:1.4.1'
+    implementation 'androidx.startup:startup-runtime:1.2.0'
+
+    // ---- Kotlin coroutines (META-INF/kotlinx_coroutines_*.version) ----
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0'
+
+    // ---- OkHttp (có trong dex) ----
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+
+    // ---- Google Play (manifest: billing 9.1.0, sign-in, FCM) ----
+    implementation 'com.android.billingclient:billing-ktx:9.1.0'
+    implementation 'com.google.android.gms:play-services-auth:21.3.0'
+    implementation 'com.google.firebase:firebase-messaging:24.1.0'
+    implementation 'com.google.firebase:firebase-installations:18.0.0'
+    implementation 'com.google.android.datatransport:transport-backend-cct:3.3.0'
+
+    // ---- Glide (com/bumptech/glide có trong dex — dùng bởi plugin) ----
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+}

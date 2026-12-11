@@ -1,0 +1,167 @@
+package defpackage;
+
+import android.content.Context;
+import android.os.Bundle;
+import android.util.Log;
+import com.google.firebase.messaging.FirebaseMessaging;
+import java.io.IOException;
+import java.util.ArrayDeque;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.ScheduledThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.TimeoutException;
+
+/* JADX INFO: compiled from: r8-map-id-be11ec429448b8d53705f16ee06aa60131d2d861812a060ca24303644b62e37a */
+/* JADX INFO: loaded from: classes.dex */
+public final class qn2 {
+    public final Context a;
+    public final mh1 b;
+    public final p6 c;
+    public final FirebaseMessaging d;
+    public final ScheduledThreadPoolExecutor f;
+    public final on2 h;
+    public final y7 e = new y7(0);
+    public boolean g = false;
+
+    public qn2(FirebaseMessaging firebaseMessaging, mh1 mh1Var, on2 on2Var, p6 p6Var, Context context, ScheduledThreadPoolExecutor scheduledThreadPoolExecutor) {
+        this.d = firebaseMessaging;
+        this.b = mh1Var;
+        this.h = on2Var;
+        this.c = p6Var;
+        this.a = context;
+        this.f = scheduledThreadPoolExecutor;
+    }
+
+    public static void a(ge3 ge3Var) throws IOException {
+        try {
+            di.c(ge3Var, 30L);
+        } catch (InterruptedException | TimeoutException e) {
+            throw new IOException("SERVICE_NOT_AVAILABLE", e);
+        } catch (ExecutionException e2) {
+            Throwable cause = e2.getCause();
+            if (cause instanceof IOException) {
+                throw ((IOException) cause);
+            }
+            if (!(cause instanceof RuntimeException)) {
+                throw new IOException(e2);
+            }
+            throw ((RuntimeException) cause);
+        }
+    }
+
+    public final void b(String str) throws IOException {
+        String strA = this.d.a();
+        Bundle bundle = new Bundle();
+        bundle.putString("gcm.topic", "/topics/" + str);
+        p6 p6Var = this.c;
+        a(p6Var.h(p6Var.t(strA, "/topics/" + str, bundle)));
+    }
+
+    public final void c(String str) throws IOException {
+        String strA = this.d.a();
+        Bundle bundle = new Bundle();
+        bundle.putString("gcm.topic", "/topics/" + str);
+        bundle.putString("delete", "1");
+        p6 p6Var = this.c;
+        a(p6Var.h(p6Var.t(strA, "/topics/" + str, bundle)));
+    }
+
+    public final synchronized void d(boolean z) {
+        this.g = z;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:32:0x008b A[Catch: IOException -> 0x0062, TryCatch #2 {IOException -> 0x0062, blocks: (B:15:0x002b, B:32:0x008b, B:34:0x0093, B:20:0x003c, B:22:0x0044, B:24:0x004f, B:27:0x0065, B:29:0x006d, B:31:0x0078), top: B:88:0x002b }] */
+    /* JADX WARN: Code duplicated, block: B:34:0x0093 A[Catch: IOException -> 0x0062, TRY_LEAVE, TryCatch #2 {IOException -> 0x0062, blocks: (B:15:0x002b, B:32:0x008b, B:34:0x0093, B:20:0x003c, B:22:0x0044, B:24:0x004f, B:27:0x0065, B:29:0x006d, B:31:0x0078), top: B:88:0x002b }] */
+    /* JADX WARN: Instruction removed from duplicated block: B:34:0x0093, please report this as an issue */
+    public final boolean e() throws IOException {
+        nn2 nn2VarA;
+        while (true) {
+            synchronized (this) {
+                try {
+                    nn2VarA = this.h.a();
+                    if (nn2VarA == null) {
+                        break;
+                    }
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+            try {
+                String str = nn2VarA.b;
+                String str2 = nn2VarA.a;
+                int iHashCode = str.hashCode();
+                if (iHashCode != 83) {
+                    if (iHashCode == 85 && str.equals("U")) {
+                        c(str2);
+                        if (Log.isLoggable("FirebaseMessaging", 3)) {
+                            Log.d("FirebaseMessaging", "Unsubscribe from topic: " + str2 + " succeeded.");
+                        }
+                    } else if (Log.isLoggable("FirebaseMessaging", 3)) {
+                        Log.d("FirebaseMessaging", "Unknown topic operation" + nn2VarA + ".");
+                    }
+                } else if (str.equals("S")) {
+                    b(str2);
+                    if (Log.isLoggable("FirebaseMessaging", 3)) {
+                        Log.d("FirebaseMessaging", "Subscribe to topic: " + str2 + " succeeded.");
+                    }
+                } else if (Log.isLoggable("FirebaseMessaging", 3)) {
+                    Log.d("FirebaseMessaging", "Unknown topic operation" + nn2VarA + ".");
+                }
+                on2 on2Var = this.h;
+                synchronized (on2Var) {
+                    try {
+                        j8 j8Var = on2Var.a;
+                        String str3 = nn2VarA.c;
+                        synchronized (((ArrayDeque) j8Var.y)) {
+                            try {
+                                if (((ArrayDeque) j8Var.y).remove(str3)) {
+                                    ((ScheduledThreadPoolExecutor) j8Var.z).execute(new wn0(18, j8Var));
+                                }
+                            } catch (Throwable th2) {
+                                throw th2;
+                            }
+                        }
+                    } catch (Throwable th3) {
+                        throw th3;
+                    }
+                }
+                synchronized (this.e) {
+                    try {
+                        String str4 = nn2VarA.c;
+                        if (this.e.containsKey(str4)) {
+                            ArrayDeque arrayDeque = (ArrayDeque) this.e.get(str4);
+                            zj2 zj2Var = (zj2) arrayDeque.poll();
+                            if (zj2Var != null) {
+                                zj2Var.b(null);
+                            }
+                            if (arrayDeque.isEmpty()) {
+                                this.e.remove(str4);
+                            }
+                        }
+                    } catch (Throwable th4) {
+                        throw th4;
+                    }
+                }
+            } catch (IOException e) {
+                if (!"SERVICE_NOT_AVAILABLE".equals(e.getMessage()) && !"INTERNAL_SERVER_ERROR".equals(e.getMessage()) && !"TOO_MANY_SUBSCRIBERS".equals(e.getMessage())) {
+                    if (e.getMessage() != null) {
+                        throw e;
+                    }
+                    Log.e("FirebaseMessaging", "Topic operation failed without exception message. Will retry Topic operation.");
+                    return false;
+                }
+                Log.e("FirebaseMessaging", "Topic operation failed: " + e.getMessage() + ". Will retry Topic operation.");
+                return false;
+            }
+        }
+        if (Log.isLoggable("FirebaseMessaging", 3)) {
+            Log.d("FirebaseMessaging", "topic sync succeeded");
+        }
+        return true;
+    }
+
+    public final void f(long j) {
+        this.f.schedule(new sn2(this, this.a, this.b, Math.min(Math.max(30L, 2 * j), 28800L)), j, TimeUnit.SECONDS);
+        d(true);
+    }
+}

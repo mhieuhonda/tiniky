@@ -1,0 +1,196 @@
+{
+  "version": "2026-10-16",
+  "updated": "2026-11-26",
+  "operator": "Tiniky",
+  "email": "hotro@tiniky.win",
+  "safety_email": "admin@tiniky.win",
+  "website": "https://tiniky.win/help",
+  "documents": [
+    {
+      "id": "privacy",
+      "title": "Chính sách quyền riêng tư",
+      "summary": "Dữ liệu Tiniky xử lý, mục đích sử dụng và quyền kiểm soát của bạn.",
+      "sections": [
+        {
+          "title": "1. Phạm vi và liên hệ",
+          "text": "Chính sách áp dụng cho ứng dụng Tiniky, website tiniky.win và các dịch vụ liên quan. Email liên hệ về quyền riêng tư: hotro@tiniky.win. Phiên bản ngày 16/10/2026. Bạn được thông báo khi có thay đổi quan trọng; thay đổi cần sự đồng ý sẽ được yêu cầu xác nhận lại."
+        },
+        {
+          "title": "2. Dữ liệu tài khoản và hồ sơ",
+          "text": "Chúng tôi xử lý email, thông tin xác thực do Supabase Auth quản lý, tên hiển thị, ngày sinh để kiểm tra độ tuổi và các trường hồ sơ bạn tự cung cấp như ảnh, tiểu sử, giới tính, nơi sống, công việc, học vấn, website. Ngày sinh và email tài khoản được lưu trong phần tài khoản riêng tư, không đưa vào hồ sơ công khai. Không yêu cầu bạn gửi mật khẩu, mã xác thực hoặc giấy tờ tùy thân qua tin nhắn hỗ trợ."
+        },
+        {
+          "title": "3. Nội dung và hoạt động",
+          "text": "Tiniky lưu bài viết, ảnh, video, bình luận, lượt thích, nội dung chia sẻ, quan hệ bạn bè/theo dõi, nội dung tin nhắn, thành viên nhóm, thời điểm đọc/gửi và trạng thái hoạt động. Báo cáo vi phạm có thể chứa nội dung bị báo cáo, lý do và mô tả của người gửi. Với tin nhắn riêng, luồng kiểm duyệt chỉ cung cấp tin nhắn được báo cáo cho người có quyền xử lý, không mở toàn bộ lịch sử chat theo một báo cáo."
+        },
+        {
+          "title": "4. Camera, microphone, ảnh và thông báo",
+          "text": "Bạn chọn ảnh/video qua bộ chọn tệp của thiết bị. Camera và microphone phục vụ chụp/quay và cuộc gọi khi bạn sử dụng tính năng và cấp quyền. Ứng dụng không tự ghi âm cuộc gọi hoặc tự tải toàn bộ thư viện ảnh. Bạn có thể từ chối quyền hoặc thay đổi trong cài đặt thiết bị; tính năng liên quan có thể không sử dụng được. Quyền thông báo dùng báo tin nhắn, cuộc gọi và tương tác, có thể tắt theo từng loại."
+        },
+        {
+          "title": "5. Dữ liệu kỹ thuật và mục đích",
+          "text": "Nhà cung cấp hạ tầng có thể xử lý địa chỉ IP, nhật ký lỗi/truy cập, thông tin thiết bị và kết nối để bảo mật và vận hành. OneSignal xử lý mã đăng ký nhận thông báo, mã người dùng trong Tiniky và dữ liệu thiết bị cần cho thông báo, số phiên sử dụng, thời lượng phiên và tương tác với thông báo để phân tích vận hành và hiệu quả gửi tin. Cuộc gọi WebRTC trao đổi âm thanh/hình ảnh và thông tin kết nối với người tham gia; máy chủ chuyển tiếp TURN có thể xử lý lưu lượng cuộc gọi. Dữ liệu được sử dụng để đăng nhập, cung cấp tính năng, gửi thông báo theo cài đặt, ngăn spam/gian lận, xử lý báo cáo, hỗ trợ và cải thiện độ ổn định."
+        },
+        {
+          "title": "6. Ai có thể xem và bên cung cấp dịch vụ",
+          "text": "Nội dung Công khai có thể được người dùng khác truy cập và chia sẻ. Nội dung Bạn bè/Chỉ mình tôi được kiểm tra quyền; người đã được xem vẫn có thể chụp màn hình hoặc lưu bản sao. Tin nhắn và tệp chat dành cho thành viên cuộc trò chuyện theo quyền máy chủ. Tiniky dùng Supabase cho tài khoản, database và một số tệp; Cloudflare R2/Workers để phân phối tệp; Cloudflare Pages để lưu trữ website tiniky.win; OneSignal và hệ thống thông báo nền tảng để gửi thông báo. Dữ liệu và bản sao lưu có thể được xử lý ở quốc gia khác tùy hạ tầng của nhà cung cấp. Tệp Cloudinary cũ được giữ trong giai đoạn chuyển đổi/khôi phục và thuộc quy trình xóa dữ liệu khi có yêu cầu hợp lệ. Chúng tôi không bán dữ liệu cá nhân, không dùng dữ liệu để quảng cáo cá nhân hóa trong phiên bản này. Việc cung cấp dữ liệu cho cơ quan có thẩm quyền chỉ thực hiện theo yêu cầu hợp lệ và pháp luật áp dụng."
+        },
+        {
+          "title": "7. An toàn và giới hạn",
+          "text": "Tiniky dùng HTTPS, kiểm tra phiên đăng nhập, quyền truy cập database/storage và phân quyền quản trị. Khóa máy chủ không được đóng gói trong ứng dụng. Tin nhắn lưu trên máy chủ để đồng bộ và thực hiện các tính năng; chúng tôi không quảng cáo tin nhắn là mã hóa đầu cuối. Không có hệ thống nào loại bỏ hoàn toàn rủi ro. Không đăng thông tin định danh, tài chính, vị trí chính xác hay dữ liệu nhạy cảm của bạn/người khác khi không cần thiết."
+        },
+        {
+          "title": "8. Trẻ vị thành niên",
+          "text": "Tiniky dành cho người từ 13 tuổi trở lên. Người dùng từ 13 tuổi có thể đăng bài, nhắn tin và nhận tin nhắn sau khi xác thực tài khoản và chấp nhận chính sách; không cần xác nhận email người giám hộ để sử dụng các tính năng này. Ngày sinh được giữ riêng tư. Không tạo tài khoản nếu dưới 13 tuổi. Các biện pháp chặn, báo cáo, quyền riêng tư và kiểm duyệt áp dụng cho mọi tài khoản."
+        },
+        {
+          "title": "9. Thời gian lưu và xóa",
+          "text": "Dữ liệu tài khoản được giữ khi tài khoản còn hoạt động để cung cấp dịch vụ. Yêu cầu xóa được xác minh quyền sở hữu trước khi xử lý. Yêu cầu xóa có thời gian chờ 60 ngày. Đăng nhập lại trong 60 ngày tự động hủy yêu cầu; hồ sơ và nội dung được khôi phục theo trạng thái kiểm duyệt trước đó. Nếu không đăng nhập, dữ liệu và tệp liên quan được xóa khỏi hệ thống hoạt động sau khi hết thời gian chờ. Một số dữ liệu an toàn/pháp lý cần thiết có thể được giữ giới hạn: hồ sơ báo cáo và hành động kiểm duyệt tối đa 180 ngày, trừ khi pháp luật hoặc vụ việc cụ thể yêu cầu khác. Nhật ký vận hành và bản sao lưu tuân theo chu kỳ lưu của từng nhà cung cấp; dữ liệu đã xóa không được khôi phục để tiếp tục dùng tài khoản. Nếu có lý do hợp lệ phải giữ lâu hơn, chúng tôi thông báo phạm vi và lý do phù hợp. Bản sao người khác đã tự lưu hoặc đã chia sẻ ra ngoài dịch vụ nằm ngoài khả năng thu hồi trực tiếp của Tiniky."
+        },
+        {
+          "title": "10. Quyền và liên hệ",
+          "text": "Bạn có thể sửa hồ sơ, chọn người xem bài viết, chặn người khác, quản lý thông báo, gửi phản ánh, yêu cầu truy cập/sửa/xóa dữ liệu hoặc rút sự đồng ý. Mở Cài đặt → Hỗ trợ và chính sách hoặc gửi email hotro@tiniky.win từ email đã đăng ký. Không cần cài lại app để yêu cầu xóa: dùng trang Xóa tài khoản trên website. Chúng tôi xác minh yêu cầu theo cách phù hợp và phản hồi trong thời hạn áp dụng; việc rút sự đồng ý có thể làm ngừng tính năng cần dữ liệu đó."
+        },
+        {
+          "title": "Đề xuất nội dung",
+          "text": "Tiniky dùng các mối quan hệ bạn bè, theo dõi, mục yêu thích và tín hiệu xem để sắp xếp Bảng tin và Video. Tín hiệu gồm bài đã xem, thời gian video thực sự phát, xem hết, xem lại, bỏ qua sớm, lưu và chia sẻ. Lịch sử xem chỉ thuộc tài khoản của bạn, không hiển thị cho người dùng khác. Chúng tôi dùng tín hiệu trong 60 ngày gần nhất để đề xuất nội dung và tự động dọn tín hiệu cũ. Dữ liệu này không dùng cho quảng cáo cá nhân hóa. Cloudflare Realtime TURN hỗ trợ chuyển tiếp cuộc gọi khi hai thiết bị không kết nối trực tiếp được; khóa dịch vụ chỉ được lưu trên máy chủ."
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "title": "Điều khoản sử dụng",
+      "summary": "Các điều kiện sử dụng Tiniky và trách nhiệm của người dùng.",
+      "sections": [
+        {
+          "title": "1. Chấp nhận và độ tuổi",
+          "text": "Bằng việc chủ động chấp nhận điều khoản, bạn đồng ý tuân thủ Điều khoản sử dụng, Tiêu chuẩn cộng đồng và các quy định an toàn của Tiniky. Bạn phải từ 13 tuổi trở lên và cung cấp ngày sinh chính xác. Bạn có thể sửa ngày sinh trong phần chỉnh sửa trang cá nhân; ngày sinh được giữ riêng tư."
+        },
+        {
+          "title": "2. Tài khoản và bảo mật",
+          "text": "Cung cấp thông tin chính xác, giữ bí mật thông tin đăng nhập và chịu trách nhiệm đối với hoạt động tài khoản trong phạm vi pháp luật. Không mạo danh, mua bán tài khoản, vượt kiểm soát truy cập, thu thập dữ liệu tự động trái phép, phát tán mã độc, spam hay thao túng tương tác. Báo ngay cho hỗ trợ nếu nghi ngờ tài khoản bị chiếm đoạt."
+        },
+        {
+          "title": "3. Quyền đối với nội dung",
+          "text": "Bạn giữ quyền đối với nội dung của mình và chỉ đăng nội dung bạn có quyền sử dụng, bao gồm quyền về hình ảnh, nhạc và dữ liệu của người khác. Bạn cấp cho Tiniky quyền không độc quyền cần thiết để lưu, xử lý, hiển thị và phân phối nội dung theo đối tượng xem bạn chọn nhằm cung cấp dịch vụ. Quyền này kết thúc khi nội dung được xóa khỏi hệ thống hoạt động, ngoại trừ bản sao lưu giới hạn, hồ sơ an toàn cần thiết hoặc nghĩa vụ hợp pháp. Không suy diễn rằng một bản nhạc/tệp có trên Internet thì được phép ghép và phân phối lại."
+        },
+        {
+          "title": "4. Nội dung và hành vi bị cấm",
+          "text": "Nghiêm cấm bóc lột/xâm hại tình dục trẻ em dưới mọi hình thức; nội dung tình dục/khiêu dâm; đe dọa, bắt nạt, quấy rối; thù ghét; bạo lực nghiêm trọng hoặc cổ súy tự hại; lừa đảo; hoạt động hàng hóa/dịch vụ bất hợp pháp; tiết lộ dữ liệu riêng tư; vi phạm bản quyền; spam và hành vi gây hại hệ thống. Quy định áp dụng cho bài viết, video, bình luận, hồ sơ, tin nhắn, cuộc gọi và nhóm."
+        },
+        {
+          "title": "5. Báo cáo và thực thi",
+          "text": "Bạn có thể báo cáo nội dung hoặc người dùng và chặn liên lạc trong app. Tiniky xem xét báo cáo, ưu tiên an toàn trẻ em và nguy cơ gây hại, có thể hạn chế nội dung, cảnh cáo, đình chỉ hoặc chấm dứt tài khoản theo mức độ. Khi cần bảo vệ an toàn hoặc đáp ứng pháp luật, có thể hành động trước khi thông báo. Có thể khiếu nại qua email hỗ trợ kèm mã báo cáo hoặc thông tin tài khoản; không gửi lại nội dung bất hợp pháp làm bằng chứng qua email."
+        },
+        {
+          "title": "6. Dịch vụ và trách nhiệm",
+          "text": "Tiniky có thể cập nhật tính năng, sửa lỗi hoặc tạm ngừng để bảo trì/an toàn. Nội dung người dùng không phải xác nhận hay cam kết của Tiniky. Dịch vụ không thay thế kênh hỗ trợ khẩn cấp. Việc giới hạn trách nhiệm hoặc xử lý tranh chấp phải tuân thủ pháp luật áp dụng và không loại bỏ quyền bắt buộc của người tiêu dùng. Không bảo đảm dịch vụ luôn không gián đoạn hoặc mọi nội dung người dùng đều chính xác."
+        },
+        {
+          "title": "7. Chấm dứt và thay đổi",
+          "text": "Bạn có thể yêu cầu xóa tài khoản bất cứ lúc nào theo trang Xóa tài khoản. Chúng tôi có thể đình chỉ/chấm dứt khi có vi phạm hoặc yêu cầu hợp lệ; cơ chế khiếu nại vẫn được cung cấp. Thay đổi quan trọng được thông báo và yêu cầu đồng ý lại khi cần. Liên hệ Tiniky tại hotro@tiniky.win. Phiên bản 16/10/2026."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Tiêu chuẩn cộng đồng",
+      "summary": "Quy tắc để kết nối, chia sẻ và trò chuyện an toàn.",
+      "sections": [
+        {
+          "title": "Tôn trọng và bảo vệ người khác",
+          "text": "Không quấy rối, đe dọa, bắt nạt, mạo danh, kích động thù ghét hoặc công khai dữ liệu riêng tư. Tôn trọng việc người khác từ chối liên lạc; không tạo tài khoản mới để né chặn. Không gửi nội dung tình dục không được yêu cầu hoặc ép buộc người khác chia sẻ ảnh, video, tiền hay dữ liệu cá nhân."
+        },
+        {
+          "title": "Không chấp nhận xâm hại trẻ em",
+          "text": "Cấm tuyệt đối nội dung/hành vi xâm hại hoặc bóc lột tình dục trẻ em (CSAE), gồm dụ dỗ, gạ gẫm, tống tiền bằng hình ảnh, mua bán, trao đổi, tạo hoặc phân phối tài liệu xâm hại tình dục trẻ em (CSAM), kể cả hình ảnh tổng hợp. Dùng mục Báo cáo → An toàn trẻ em; không tải xuống, chia sẻ lại hoặc gửi bản sao nội dung đó cho người khác."
+        },
+        {
+          "title": "Nội dung được phép",
+          "text": "Chia sẻ nội dung hợp pháp, có quyền sử dụng, không gây hại. Tiniky không cho phép nội dung khiêu dâm/tình dục, bạo lực ghê rợn, cổ súy tự hại, lừa đảo, quảng bá hoạt động bất hợp pháp, spam hoặc vi phạm bản quyền. Không dùng nhãn, đường dẫn, hình đại diện hay cách viết né để phát tán nội dung bị cấm."
+        },
+        {
+          "title": "Báo cáo, chặn và khiếu nại",
+          "text": "Trong menu nội dung/người dùng chọn Báo cáo, chọn lý do và cung cấp mô tả ngắn. Với tin nhắn, nhấn giữ tin cần báo cáo. Bạn có thể chặn riêng tin nhắn/cuộc gọi hoặc chặn người dùng, và quản lý trong Cài đặt → Danh sách chặn. Kết quả báo cáo có trong mục Báo cáo của tôi. Khiếu nại gửi tới hotro@tiniky.win, ghi mã báo cáo và lý do; không gửi nội dung xâm hại trẻ em qua email."
+        },
+        {
+          "title": "Cách xử lý vi phạm",
+          "text": "Người có quyền quản trị xem bằng chứng cần thiết, ghi lý do xử lý và có thể gỡ/ẩn nội dung, cảnh cáo, đình chỉ hoặc khóa tài khoản. Báo cáo không tự động làm nội dung bị gỡ dựa trên số lượng, nhằm giảm lạm dụng báo cáo. Các mối nguy an toàn trẻ em được ưu tiên. Chúng tôi hợp tác với cơ quan có thẩm quyền khi có yêu cầu hoặc nghĩa vụ hợp pháp."
+        }
+      ]
+    },
+    {
+      "id": "child-safety",
+      "title": "Tiêu chuẩn an toàn trẻ em",
+      "summary": "Quy định công khai chống xâm hại và bóc lột tình dục trẻ em của Tiniky.",
+      "sections": [
+        {
+          "title": "Cam kết và phạm vi",
+          "text": "Tiniky nghiêm cấm xâm hại/bóc lột tình dục trẻ em (CSAE) và tài liệu xâm hại tình dục trẻ em (CSAM), bao gồm dụ dỗ, cưỡng ép, tống tiền tình dục, mua bán trẻ em và tạo/phân phối hình ảnh xâm hại, kể cả nội dung do máy tính tạo ra. Quy định áp dụng toàn bộ nội dung công khai, chat riêng, nhóm, hồ sơ và cuộc gọi."
+        },
+        {
+          "title": "Báo cáo ngay trong app",
+          "text": "Chọn Báo cáo → An toàn trẻ em tại menu người dùng/nội dung, hoặc nhấn giữ tin nhắn cần báo cáo. Mô tả ngắn nguy cơ và gửi; không tải hoặc phát tán lại nội dung xâm hại. Có thể chặn người dùng ngay. Trang Hỗ trợ cũng có kênh phản ánh cho người giám hộ và người không còn dùng app."
+        },
+        {
+          "title": "Xử lý và cơ quan có thẩm quyền",
+          "text": "Báo cáo an toàn trẻ em được ưu tiên trong hàng đợi quản trị. Khi biết có nội dung xâm hại, Tiniky thực hiện hạn chế truy cập/gỡ bỏ phù hợp, xử lý tài khoản liên quan, giữ bằng chứng tối thiểu có kiểm soát theo nghĩa vụ hợp pháp và thực hiện quy trình báo cáo tới cơ quan có thẩm quyền tại khu vực liên quan hoặc NCMEC khi áp dụng. Không yêu cầu người dùng tự điều tra hoặc gửi lại tài liệu bất hợp pháp. Dịch vụ không phải kênh cứu trợ khẩn cấp; nếu có nguy hiểm trước mắt, hãy liên hệ dịch vụ khẩn cấp tại địa phương."
+        },
+        {
+          "title": "Người dùng vị thành niên và người giám hộ",
+          "text": "Không dành cho người dưới 13 tuổi. Người dùng từ 13 tuổi có thể đăng bài và nhắn tin bình thường, không cần xác nhận email người giám hộ. Không chia sẻ địa chỉ, trường học, giấy tờ, vị trí chính xác, mật khẩu hoặc hình ảnh nhạy cảm; không chuyển tiền hay gặp người lạ theo yêu cầu trong app. Người giám hộ có thể yêu cầu rút sự đồng ý, hạn chế hoặc xóa tài khoản qua hỗ trợ sau khi xác minh phù hợp."
+        },
+        {
+          "title": "Đầu mối phụ trách",
+          "text": "Đầu mối an toàn trẻ em: Bộ phận An toàn của Tiniky. Email: admin@tiniky.win. Tiêu đề đề nghị: [Tiniky — An toàn trẻ em]. Email này dành cho báo cáo, phản ánh và liên hệ từ Google Play/cơ quan có thẩm quyền; không đính kèm CSAM. Quy trình và tiêu chuẩn được rà soát khi có thay đổi chính sách hoặc rủi ro mới."
+        }
+      ]
+    },
+    {
+      "id": "delete-account",
+      "title": "Yêu cầu xóa tài khoản và dữ liệu",
+      "summary": "Thực hiện trong app hoặc gửi yêu cầu ngay cả khi bạn đã gỡ ứng dụng.",
+      "sections": [
+        {
+          "title": "Cách 1: Trong ứng dụng",
+          "text": "Mở Tiniky → Cá nhân → Cài đặt → Hỗ trợ và chính sách → Xóa tài khoản. Đọc phạm vi xóa, xác thực lại và xác nhận. Yêu cầu được ghi nhận trên máy chủ; tài khoản bị hạn chế trong khi dữ liệu và tệp liên quan được xử lý. Đây là yêu cầu xóa tài khoản, không phải đăng xuất hay tạm ẩn hồ sơ."
+        },
+        {
+          "title": "Cách 2: Không cần cài ứng dụng",
+          "text": "Gửi email tới hotro@tiniky.win từ địa chỉ đã đăng ký Tiniky, với tiêu đề [Tiniky] Yêu cầu xóa tài khoản. Ghi tên hiển thị hoặc ID công khai nếu nhớ. Nếu mất quyền truy cập email, mô tả tình trạng để được hướng dẫn xác minh phù hợp. Không gửi mật khẩu, mã OTP hoặc ảnh giấy tờ qua email. Nút Soạn yêu cầu bên dưới mở trình soạn email; yêu cầu chỉ được gửi khi bạn bấm Gửi trong dịch vụ email của mình."
+        },
+        {
+          "title": "Dữ liệu xử lý khi xóa",
+          "text": "Phạm vi gồm tài khoản đăng nhập, hồ sơ, nội dung/tệp do tài khoản đăng, tương tác và các liên kết thuộc tài khoản trong database, Supabase Storage, Cloudflare R2 và nhà cung cấp liên quan. Thành viên nhóm còn lại có thể tiếp tục dùng nhóm; nội dung của người khác không bị xóa thay cho họ. Bản sao đã được người khác lưu/chia sẻ ngoài Tiniky không thể thu hồi trực tiếp. Hồ sơ an toàn/pháp lý cần thiết được giữ giới hạn theo Chính sách quyền riêng tư, không dùng để tiếp tục tài khoản."
+        },
+        {
+          "title": "Xác minh, thời gian và hỗ trợ",
+          "text": "Chúng tôi xác minh quyền sở hữu trước khi thực hiện để tránh xóa nhầm. Sau khi xác minh, yêu cầu chờ 60 ngày không đăng nhập trước khi thực hiện xóa; đăng nhập lại trong thời gian chờ tự động hủy yêu cầu. Nếu có yêu cầu pháp lý hoặc vấn đề cần làm rõ, chúng tôi thông báo phù hợp. Bạn có thể gửi yêu cầu xóa một số dữ liệu mà vẫn giữ tài khoản qua cùng email, ghi rõ phạm vi mong muốn. Liên hệ: hotro@tiniky.win."
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Hỗ trợ Tiniky",
+      "summary": "Kênh hỗ trợ tài khoản, quyền riêng tư, an toàn và bản quyền.",
+      "sections": [
+        {
+          "title": "Liên hệ",
+          "text": "Email hỗ trợ: hotro@tiniky.win. Bản quyền, an toàn và liên hệ từ cơ quan có thẩm quyền: admin@tiniky.win. Vui lòng ghi rõ chủ đề: tài khoản, lỗi kỹ thuật, quyền riêng tư, xóa dữ liệu, an toàn trẻ em, khiếu nại hoặc bản quyền; kèm ID công khai/mã báo cáo nếu có. Không gửi mật khẩu, OTP hoặc dữ liệu nhạy cảm không cần thiết."
+        },
+        {
+          "title": "Báo cáo vi phạm và bản quyền",
+          "text": "Ưu tiên dùng chức năng Báo cáo ngay trong app để gắn đúng nội dung. Chủ sở hữu quyền có thể gửi thông tin tác phẩm, liên kết/ID nội dung trong Tiniky, căn cứ quyền sở hữu hoặc đại diện và yêu cầu xử lý qua email. Người bị xử lý có thể phản hồi/khiếu nại. Không giả mạo quyền sở hữu hoặc lạm dụng báo cáo để gây hại người khác."
+        },
+        {
+          "title": "Quyền riêng tư và người giám hộ",
+          "text": "Bạn có thể yêu cầu truy cập, sửa, xóa dữ liệu hoặc phản ánh việc sử dụng tài khoản trẻ vị thành niên. Cần xác minh phù hợp trước khi cung cấp dữ liệu hay thay đổi tài khoản. Không đăng ngày sinh, email tài khoản, ảnh giấy tờ hoặc thông tin liên hệ riêng tư vào phần mô tả công khai."
+        },
+        {
+          "title": "Khi gặp nguy hiểm",
+          "text": "Chặn liên lạc, báo cáo và ngừng chia sẻ thông tin. Nếu có nguy hiểm trực tiếp, liên hệ dịch vụ khẩn cấp tại địa phương. Tiniky không cung cấp phản hồi khẩn cấp theo thời gian thực. Không tự đối đầu, điều tra hoặc phát tán lại nội dung xâm hại để làm bằng chứng."
+        }
+      ]
+    }
+  ]
+}

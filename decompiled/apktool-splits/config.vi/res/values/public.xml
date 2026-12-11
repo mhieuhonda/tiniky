@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="string" name="abc_action_mode_done" id="0x7f110004" />
+    <public type="string" name="abc_capital_off" id="0x7f110007" />
+    <public type="string" name="abc_capital_on" id="0x7f110008" />
+    <public type="string" name="abc_search_hint" id="0x7f110013" />
+    <public type="string" name="abc_searchview_description_clear" id="0x7f110014" />
+    <public type="string" name="abc_searchview_description_search" id="0x7f110016" />
+    <public type="string" name="abc_searchview_description_submit" id="0x7f110017" />
+    <public type="string" name="abc_searchview_description_voice" id="0x7f110018" />
+    <public type="string" name="abc_toolbar_collapse_description" id="0x7f11001b" />
+    <public type="string" name="call_notification_answer_action" id="0x7f11001f" />
+    <public type="string" name="call_notification_answer_video_action" id="0x7f110020" />
+    <public type="string" name="call_notification_decline_action" id="0x7f110021" />
+    <public type="string" name="call_notification_hang_up_action" id="0x7f110022" />
+    <public type="string" name="call_notification_incoming_text" id="0x7f110023" />
+    <public type="string" name="call_notification_ongoing_text" id="0x7f110024" />
+    <public type="string" name="call_notification_screening_text" id="0x7f110025" />
+    <public type="string" name="common_google_play_services_enable_button" id="0x7f110026" />
+    <public type="string" name="common_google_play_services_enable_text" id="0x7f110027" />
+    <public type="string" name="common_google_play_services_enable_title" id="0x7f110028" />
+    <public type="string" name="common_google_play_services_install_button" id="0x7f110029" />
+    <public type="string" name="common_google_play_services_install_text" id="0x7f11002a" />
+    <public type="string" name="common_google_play_services_install_title" id="0x7f11002b" />
+    <public type="string" name="common_google_play_services_notification_channel_name" id="0x7f11002c" />
+    <public type="string" name="common_google_play_services_notification_ticker" id="0x7f11002d" />
+    <public type="string" name="common_google_play_services_unknown_issue" id="0x7f11002e" />
+    <public type="string" name="common_google_play_services_unsupported_text" id="0x7f11002f" />
+    <public type="string" name="common_google_play_services_update_button" id="0x7f110030" />
+    <public type="string" name="common_google_play_services_update_text" id="0x7f110031" />
+    <public type="string" name="common_google_play_services_update_title" id="0x7f110032" />
+    <public type="string" name="common_google_play_services_updating_text" id="0x7f110033" />
+    <public type="string" name="common_google_play_services_wear_update_text" id="0x7f110034" />
+    <public type="string" name="common_open_on_phone" id="0x7f110035" />
+    <public type="string" name="not_set" id="0x7f110085" />
+</resources>

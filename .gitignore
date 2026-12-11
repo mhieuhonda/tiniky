@@ -1,0 +1,19 @@
+# Build outputs
+*.apk
+*.aab
+*.keystore
+!recovery-artifacts/**
+
+# Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
